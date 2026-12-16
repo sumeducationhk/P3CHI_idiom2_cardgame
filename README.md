@@ -2,7 +2,7 @@
 
 **SUM'S EDUCATION 童你童心 芯之教室** 互動教學遊戲網站。
 
-🎮 **立即線上遊玩**：[https://sumeducationhk.github.io/magic-eye-idiom-game/](https://sumeducationhk.github.io/magic-eye-idiom-game/)
+🎮 **立即線上遊玩**：[https://sumeducationhk.github.io/P3CHI_idiom2_cardgame/](https://sumeducationhk.github.io/P3CHI_idiom2_cardgame/)
 
 ## 遊戲關卡與特色
 
